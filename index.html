@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- SEO: заменить на Title / Description с текущего bearings.moscow -->
+<title>{{Title с текущего сайта}} – подшипники для предприятий</title>
+<meta name="claude:search" content="Демо-сайт поставщика подшипников для предприятий: лендинг с ассортиментом, шагами получения коммерческого предложения и формой «Запросить КП». Тёмно-графитовый промышленный стиль с жёлтым акцентом, данные компании пока стоят слотами. Одностраничник для переноса на Тильду.">
+<meta name="description" content="{{Description с текущего сайта}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "{{компания}}",
+  "url": "https://bearings.moscow",
+  "telephone": "{{телефон}}",
+  "email": "{{email}}",
+  "address": {"@type": "PostalAddress", "addressLocality": "Москва", "streetAddress": "{{адрес}}"}
+}
+</script>
+<style>
+  :root{
+    --ink:#15181c; --graphite:#23282e; --steel:#8a949e; --line:#d9dde1;
+    --paper:#f3f4f5; --white:#fff; --signal:#f2a516; --signal-ink:#1a1200;
+    --mono:'IBM Plex Mono',ui-monospace,monospace; --sans:'Manrope',system-ui,sans-serif;
+    --wrap:1200px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.5;font-size:17px}
+  a{color:inherit}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  .slot{background:rgba(242,165,22,.16);border:1px dashed var(--signal);border-radius:4px;padding:0 4px;font-family:var(--mono);font-size:.85em;white-space:nowrap}
+  .on-dark .slot{background:rgba(242,165,22,.12);color:#ffd27a}
+  .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--steel)}
+  h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:10px 0 18px}
+  .lead{font-size:19px;color:#4a525a;max-width:640px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--signal);color:var(--signal-ink);font-weight:700;font-size:16px;padding:16px 26px;border-radius:6px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(242,165,22,.35)}
+  .btn--ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+  .btn--ghost:hover{box-shadow:none;background:rgba(255,255,255,.06)}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:var(--graphite);color:#fff;border-bottom:1px solid #000}
+  .hdr{display:flex;align-items:center;gap:28px;height:72px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
+  .logo i{width:30px;height:30px;border-radius:50%;border:6px solid var(--signal);box-shadow:inset 0 0 0 4px var(--graphite),inset 0 0 0 8px var(--steel)}
+  nav{display:flex;gap:24px;margin-left:auto}
+  nav a{text-decoration:none;font-size:15px;color:#c9ced3}
+  nav a:hover{color:#fff}
+  .hdr .phone{font-weight:700;text-decoration:none}
+  .hdr .btn{padding:11px 18px;font-size:15px}
+  .burger{display:none;margin-left:auto;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+
+  /* hero */
+  .hero{background:var(--graphite);color:#fff;overflow:hidden;position:relative}
+  .hero::before{content:"";position:absolute;inset:0;background:
+     linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/48px 48px,
+     linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/48px 48px}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding-top:80px;padding-bottom:88px;align-items:center}
+  .hero h1{font-size:clamp(36px,5vw,64px);line-height:1.02;font-weight:800;letter-spacing:-.03em;margin:14px 0 22px}
+  .hero h1 em{font-style:normal;color:var(--signal)}
+  .hero .lead{color:#b9c0c7}
+  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+  .spec{display:flex;gap:28px;margin-top:44px;flex-wrap:wrap}
+  .spec div{border-left:2px solid var(--signal);padding-left:12px;font-size:14px;color:#b9c0c7}
+  .spec b{display:block;color:#fff;font-size:16px}
+
+  .quick{background:var(--white);color:var(--ink);border-radius:10px;padding:28px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+  .quick h3{font-size:21px;margin-bottom:6px}
+  .quick p{font-size:14px;color:#5b636b;margin-bottom:18px}
+
+  /* forms */
+  .field{display:block;margin-bottom:12px}
+  .field span{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:#3b4249}
+  .field input,.field textarea{width:100%;font:inherit;font-size:15px;padding:12px 14px;border:1.5px solid var(--line);border-radius:6px;background:#fafbfb}
+  .field textarea{font-family:var(--mono);font-size:14px;min-height:96px;resize:vertical}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--signal);background:#fff}
+  .agree{font-size:12px;color:#7a828a;margin-top:10px}
+  form .btn{width:100%;justify-content:center}
+  .ok{display:none;padding:18px;border-radius:6px;background:#eaf6ea;color:#1f5a23;font-weight:600}
+
+  section{padding:96px 0}
+
+  /* catalog */
+  .cat{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:42px}
+  .card{background:var(--white);padding:28px;display:flex;flex-direction:column;gap:10px;min-height:230px}
+  .card svg{width:64px;height:64px}
+  .card h3{font-size:20px}
+  .card p{font-size:15px;color:#5b636b;flex:1}
+  .card .code{font-family:var(--mono);font-size:13px;color:var(--steel)}
+
+  /* brands */
+  .brands{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:40px 0}
+  .brands .wrap{display:flex;align-items:center;gap:32px;flex-wrap:wrap}
+  .brands .row{display:flex;gap:14px;flex-wrap:wrap}
+  .brands .row span.b{font-family:var(--mono);font-weight:500;padding:10px 16px;border:1px solid var(--line);border-radius:4px;color:#5b636b}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px;counter-reset:s}
+  .step{border-top:3px solid var(--ink);padding-top:20px}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono);color:var(--signal);font-weight:500;font-size:15px}
+  .step h3{font-size:19px;margin:8px 0}
+  .step p{font-size:15px;color:#5b636b}
+
+  /* why */
+  .why{background:var(--ink);color:#fff}
+  .why .lead{color:#b9c0c7}
+  .why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#2e343a;margin-top:44px;border:1px solid #2e343a}
+  .why-grid div{background:var(--ink);padding:30px}
+  .why-grid h3{font-size:19px;margin-bottom:8px}
+  .why-grid p{color:#a8b0b8;font-size:15px}
+  .note{font-family:var(--mono);font-size:12px;color:var(--signal);margin-top:10px}
+
+  /* request */
+  .req .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .req form{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:32px}
+  .req .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .req ul{list-style:none;margin-top:26px}
+  .req li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+  .req li::before{content:"→";color:var(--signal);font-weight:700}
+
+  /* footer */
+  footer{background:var(--graphite);color:#c9ced3;padding:56px 0 32px;font-size:15px}
+  .ft{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+  footer h4{color:#fff;font-size:15px;margin-bottom:12px}
+  footer p{margin-bottom:6px}
+  .copy{border-top:1px solid #3a4148;margin-top:40px;padding-top:20px;font-size:13px;color:#8a949e}
+
+  /* popup */
+  .pop{position:fixed;inset:0;background:rgba(10,12,14,.7);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+  .pop.open{display:flex}
+  .pop .quick{width:100%;max-width:460px;position:relative;max-height:92vh;overflow:auto}
+  .pop .x{position:absolute;top:10px;right:14px;background:none;border:0;font-size:28px;cursor:pointer;color:#7a828a}
+
+  /* mobile */
+  @media (max-width:960px){
+    nav,.hdr .phone,.hdr .btn{display:none}
+    .burger{display:block}
+    header.menu nav{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--graphite);border-top:1px solid #000}
+    header.menu nav a{padding:16px 24px;border-bottom:1px solid #31373d}
+    .hero .wrap,.req .wrap{grid-template-columns:1fr;gap:40px}
+    .hero .wrap{padding-top:48px;padding-bottom:56px}
+    .cat{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .ft{grid-template-columns:1fr}
+    section{padding:64px 0}
+  }
+  @media (max-width:600px){
+    body{font-size:16px}
+    .wrap{padding:0 18px}
+    .cat,.steps,.why-grid,.req .two{grid-template-columns:1fr}
+    .hero .ctas .btn{width:100%;justify-content:center}
+    .quick,.req form{padding:22px}
+    .lead{font-size:17px}
+  }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap hdr">
+    <a class="logo" href="#top"><i></i><span class="slot">{{компания}}</span></a>
+    <nav>
+      <a href="#catalog">Ассортимент</a>
+      <a href="#how">Как получить КП</a>
+      <a href="#why">Условия</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="phone" href="tel:{{телефон}}"><span class="slot">{{телефон}}</span></a>
+    <button class="btn" data-kp>Запросить КП</button>
+    <button class="burger" aria-label="Меню">☰</button>
+  </div>
+</header>
+
+<section class="hero on-dark">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Поставка подшипников · Москва</div>
+      <!-- H1: заменить на H1 с текущего bearings.moscow -->
+      <h1>Подшипники для предприятий – <em>КП по вашему списку</em></h1>
+      <p class="lead">Пришлите артикулы и количество – ответим коммерческим предложением с ценой, наличием и сроком поставки.</p>
+      <div class="ctas">
+        <button class="btn" data-kp>Запросить КП →</button>
+        <a class="btn btn--ghost" href="tel:{{телефон}}">Позвонить</a>
+      </div>
+      <div class="spec">
+        <div><b>Ответ на заявку</b><span class="slot">{{срок ответа}}</span></div>
+        <div><b>Работаем с юрлицами</b>счёт, закрывающие документы</div>
+        <div><b>Доставка</b><span class="slot">{{условия доставки}}</span></div>
+      </div>
+    </div>
+
+    <div class="quick">
+      <h3>Быстрый запрос</h3>
+      <p>Вставьте список позиций – можно прямо из Excel.</p>
+      <form data-form>
+        <label class="field"><span>Позиции и количество</span><textarea name="items" placeholder="6205-2RS — 40 шт&#10;32210 — 12 шт&#10;22220 EK — 4 шт"></textarea></label>
+        <label class="field"><span>Телефон или e-mail</span><input name="contact" required placeholder="+7 ___ ___-__-__"></label>
+        <button class="btn" type="submit">Получить КП</button>
+        <div class="ok">Заявка отправлена. Пришлём КП на указанный контакт.</div>
+        <p class="agree">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой обработки данных</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="catalog">
+  <div class="wrap">
+    <div class="eyebrow">Ассортимент</div>
+    <h2>Что поставляем</h2>
+    <p class="lead">Список групп – по образцу <span class="slot">{{ассортимент с образца}}</span>. Нужного нет в списке – всё равно присылайте запрос.</p>
+    <div class="cat">
+      <div class="card">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#15181c" stroke-width="3"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="14"/><g fill="#f2a516" stroke="none"><circle cx="32" cy="11" r="4"/><circle cx="53" cy="32" r="4"/><circle cx="32" cy="53" r="4"/><circle cx="11" cy="32" r="4"/><circle cx="47" cy="17" r="4"/><circle cx="17" cy="47" r="4"/><circle cx="47" cy="47" r="4"/><circle cx="17" cy="17" r="4"/></g></svg>
+        <h3>Шариковые</h3><p>Радиальные, радиально-упорные, самоустанавливающиеся.</p><span class="code">60xx · 62xx · 63xx · 72xx</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#15181c" stroke-width="3"><path d="M10 18h44l-6 28H16z"/><g fill="#f2a516" stroke="none"><rect x="20" y="22" width="6" height="20" rx="2"/><rect x="29" y="22" width="6" height="20" rx="2"/><rect x="38" y="22" width="6" height="20" rx="2"/></g></svg>
+        <h3>Роликовые конические</h3><p>Для узлов с комбинированной нагрузкой.</p><span class="code">302xx · 322xx · 332xx</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#15181c" stroke-width="3"><rect x="8" y="16" width="48" height="32" rx="3"/><g fill="#f2a516" stroke="none"><rect x="14" y="22" width="8" height="20" rx="2"/><rect x="28" y="22" width="8" height="20" rx="2"/><rect x="42" y="22" width="8" height="20" rx="2"/></g></svg>
+        <h3>Роликовые цилиндрические</h3><p>Высокие радиальные нагрузки.</p><span class="code">NU · NJ · NUP · N</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#15181c" stroke-width="3"><circle cx="32" cy="32" r="28"/><g fill="#f2a516" stroke="none"><ellipse cx="22" cy="24" rx="5" ry="8"/><ellipse cx="42" cy="24" rx="5" ry="8"/><ellipse cx="22" cy="42" rx="5" ry="8"/><ellipse cx="42" cy="42" rx="5" ry="8"/></g></svg>
+        <h3>Сферические роликовые</h3><p>Компенсируют перекос вала.</p><span class="code">222xx · 223xx · 230xx</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#15181c" stroke-width="3"><rect x="8" y="22" width="48" height="20" rx="3"/><g stroke="#f2a516" stroke-width="3"><path d="M16 26v12M22 26v12M28 26v12M34 26v12M40 26v12M46 26v12"/></g></svg>
+        <h3>Игольчатые</h3><p>Компактные узлы при малом радиальном габарите.</p><span class="code">NK · NA · HK</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#15181c" stroke-width="3"><path d="M6 50h52M14 50V30a18 18 0 0 1 36 0v20"/><circle cx="32" cy="30" r="9" stroke="#f2a516"/></svg>
+        <h3>Корпусные узлы</h3><p>Подшипники в корпусе, готовые к монтажу.</p><span class="code">UCP · UCF · UCFL · UCT</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="brands">
+  <div class="wrap">
+    <div class="eyebrow">Бренды</div>
+    <div class="row"><span class="b slot">{{бренд 1}}</span><span class="b slot">{{бренд 2}}</span><span class="b slot">{{бренд 3}}</span><span class="b slot">{{бренд 4}}</span><span class="b slot">{{бренд 5}}</span></div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <div class="eyebrow">Как получить КП</div>
+    <h2>От списка до поставки – четыре шага</h2>
+    <div class="steps">
+      <div class="step"><h3>Заявка</h3><p>Присылаете артикулы и количество – через форму, почтой или файлом.</p></div>
+      <div class="step"><h3>Подбор</h3><p>Проверяем наличие, предлагаем аналоги, если позиции нет.</p></div>
+      <div class="step"><h3>КП</h3><p>Цена, наличие и срок по каждой позиции – одним документом.</p></div>
+      <div class="step"><h3>Поставка</h3><p>Счёт, оплата, отгрузка с документами.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why on-dark" id="why">
+  <div class="wrap">
+    <div class="eyebrow">Условия</div>
+    <h2>Почему снабженцы работают с нами</h2>
+    <p class="lead">Пункты – с образца, без цифр, которых нет у заказчика.</p>
+    <div class="why-grid">
+      <div><h3>Склад и наличие</h3><p><span class="slot">{{склад / наличие}}</span></p><div class="note">уточнить у заказчика</div></div>
+      <div><h3>Документы</h3><p>Счёт, УПД, сертификаты <span class="slot">{{какие документы}}</span></p><div class="note">уточнить у заказчика</div></div>
+      <div><h3>Подбор аналогов</h3><p>Если нужной позиции нет – предложим замену с тем же размером и нагрузкой.</p><div class="note">уточнить у заказчика</div></div>
+      <div><h3>Доставка</h3><p><span class="slot">{{условия доставки}}</span></p><div class="note">уточнить у заказчика</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="req" id="request">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Заявка</div>
+      <h2>Запросить коммерческое предложение</h2>
+      <p class="lead">Чем точнее список, тем быстрее КП.</p>
+      <ul>
+        <li>Артикул или маркировка</li>
+        <li>Количество</li>
+        <li>Желаемый бренд или «любой»</li>
+        <li>Срок, к которому нужна поставка</li>
+      </ul>
+    </div>
+    <form data-form>
+      <div class="two">
+        <label class="field"><span>Имя</span><input name="name" required></label>
+        <label class="field"><span>Компания</span><input name="company"></label>
+      </div>
+      <div class="two">
+        <label class="field"><span>Телефон</span><input name="phone" type="tel" required></label>
+        <label class="field"><span>E-mail</span><input name="email" type="email"></label>
+      </div>
+      <label class="field"><span>Позиции и количество</span><textarea name="items" placeholder="6205-2RS — 40 шт"></textarea></label>
+      <label class="field"><span>Файл со списком (xlsx, pdf)</span><input name="file" type="file"></label>
+      <button class="btn" type="submit">Запросить КП</button>
+      <div class="ok">Заявка отправлена. Пришлём КП на указанный контакт.</div>
+      <p class="agree">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой обработки данных</a>.</p>
+    </form>
+  </div>
+</section>
+
+<footer id="contacts" class="on-dark">
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a class="logo" href="#top"><i></i><span class="slot">{{компания}}</span></a>
+        <p style="margin-top:14px">Поставка подшипников для предприятий.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p><a href="tel:{{телефон}}"><span class="slot">{{телефон}}</span></a></p>
+        <p><span class="slot">{{email}}</span></p>
+        <p>Москва, <span class="slot">{{адрес}}</span></p>
+        <p><span class="slot">{{часы}}</span></p>
+      </div>
+      <div>
+        <h4>Реквизиты</h4>
+        <p><span class="slot">{{реквизиты}}</span></p>
+        <button class="btn" data-kp style="margin-top:14px">Запросить КП</button>
+      </div>
+    </div>
+    <div class="copy">© <span class="slot">{{компания}}</span> · bearings.moscow</div>
+  </div>
+</footer>
+
+<div class="pop" id="kp">
+  <div class="quick">
+    <button class="x" aria-label="Закрыть">×</button>
+    <h3>Запросить КП</h3>
+    <p>Пришлём цену, наличие и срок по каждой позиции.</p>
+    <form data-form>
+      <label class="field"><span>Имя</span><input name="name" required></label>
+      <label class="field"><span>Телефон</span><input name="phone" type="tel" required></label>
+      <label class="field"><span>E-mail</span><input name="email" type="email"></label>
+      <label class="field"><span>Позиции и количество</span><textarea name="items"></textarea></label>
+      <button class="btn" type="submit">Отправить</button>
+      <div class="ok">Заявка отправлена. Пришлём КП на указанный контакт.</div>
+      <p class="agree">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой обработки данных</a>.</p>
+    </form>
+  </div>
+</div>
+
+<script>
+  const pop = document.getElementById('kp');
+  document.querySelectorAll('[data-kp]').forEach(b => b.addEventListener('click', () => pop.classList.add('open')));
+  pop.addEventListener('click', e => { if (e.target === pop || e.target.classList.contains('x')) pop.classList.remove('open'); });
+  document.querySelector('.burger').addEventListener('click', () => document.querySelector('header').classList.toggle('menu'));
+  document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => document.querySelector('header').classList.remove('menu')));
+  // демо: в Тильде отправку делает сама форма → на почту заказчика
+  document.querySelectorAll('[data-form]').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault(); f.querySelector('.ok').style.display = 'block'; f.querySelector('button[type=submit]').style.display = 'none';
+  }));
+</script>
+</body>
+</html>
